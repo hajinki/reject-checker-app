@@ -1,0 +1,5 @@
+streamlit
+numpy
+pandas
+google-genai
+python-dotenv
